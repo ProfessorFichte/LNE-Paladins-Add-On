@@ -93,6 +93,7 @@ public class TemplarsSkySplitterProjectile extends ProjectileEntity {
         super.onTrackedDataSet(data);
         if (data.equals(TRACKER_SCALE)) {
             this.scale = this.getDataTracker().get(TRACKER_SCALE);
+            this.calculateDimensions();
         } else if (this.getWorld().isClient && data.equals(TRACKER_SPELL_ID)) {
             var spellId = this.getDataTracker().get(TRACKER_SPELL_ID);
             if (spellId != null && !spellId.isEmpty()) {
@@ -226,9 +227,10 @@ public class TemplarsSkySplitterProjectile extends ProjectileEntity {
         if (nbt.contains(NBT_SPELL_ID)) {
             var spellId = Identifier.of(nbt.getString(NBT_SPELL_ID));
             this.spellEntry = SpellRegistry.from(this.getWorld()).getEntry(spellId).orElse(null);
+            this.getDataTracker().set(TRACKER_SPELL_ID, spellId.toString());
         }
         if (nbt.contains(NBT_SCALE)) {
-            this.scale = nbt.getFloat(NBT_SCALE);
+            this.getDataTracker().set(TRACKER_SCALE, nbt.getFloat(NBT_SCALE));
         }
     }
 }

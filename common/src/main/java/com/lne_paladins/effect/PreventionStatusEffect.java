@@ -35,7 +35,7 @@ public class PreventionStatusEffect extends StatusEffect {
     public void onApplied(LivingEntity livingEntity, int amplifier) {
         super.onApplied(livingEntity, amplifier);
         float actual_health_percentage = livingEntity.getHealth() / livingEntity.getMaxHealth();
-        float heal_amount = livingEntity.getMaxHealth() * (0.05F + (0.05F + amplifier));
+        float heal_amount = livingEntity.getMaxHealth() * (0.1F + (0.05F * amplifier));
         if(actual_health_percentage <= 0.2F){
             livingEntity.heal(heal_amount);
             if(!livingEntity.getWorld().isClient()){

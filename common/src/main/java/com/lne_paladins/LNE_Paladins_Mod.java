@@ -53,7 +53,6 @@ public class LNE_Paladins_Mod {
 		if(Platform.util().isModLoaded("loot_n_explore") || System.getProperty("fabric-api.datagen") != null) {
 			itemConfig.refresh();
 			shieldConfig.refresh();
-			effectConfig.refresh();
 			LNEShields.register(shieldConfig.value.shields);
 			WeaponRegister.register(itemConfig.value.weapons);
 			itemConfig.save();
@@ -61,6 +60,7 @@ public class LNE_Paladins_Mod {
 		}
 	}
 	public static void registerEffects(){
+		effectConfig.refresh();
 		LNE_PaladinsEffects.register(effectConfig.value);
 		effectConfig.save();
 	}
