@@ -8,7 +8,7 @@
         "element_type": "minecraft:single_pool_element",
         "location": "lne_paladins:holy_shrine/main_0",
         "projection": "rigid",
-        "processors": "minecraft:empty"
+        "processors": "lne_paladins:holy_frames"
       }
     }
   ]

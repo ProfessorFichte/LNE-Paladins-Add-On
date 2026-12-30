@@ -35,6 +35,9 @@ configurations {
 }
 
 repositories {
+    mavenLocal {
+        content { includeModule('maven.modrinth', 'more-rpg-library') }
+    }
     maven {
         name = 'NeoForged'
         url = 'https://maven.neoforged.net/releases'

@@ -7,6 +7,9 @@ architectury {
 def platform = "fabric";
 
 repositories {
+    mavenLocal {
+        content { includeModule('maven.modrinth', 'more-rpg-library') }
+    }
     maven { url 'https://maven.kosmx.dev/' }
     maven { url 'https://maven.shedaniel.me/' }
     maven { url 'https://maven.azuredoom.com/mods' }

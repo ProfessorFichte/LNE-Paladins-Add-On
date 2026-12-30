@@ -5,11 +5,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [1.3.2+1.21.1]
 
+### Changed
+
+- Item frames in the churches, mosques and shrines now show random items, Healing Runes only when Runes is installed. Needs More RPG Library 2.9.0
+
 ### Fixed
 
 - Changes in the effects config are no longer overwritten with the defaults on every start
 - Prevention healed more than 100% of your max health when applied below 20% health with a higher effect level
 - The hitbox of Templar's Sky Splitter now matches its size, and a sword loaded from a save keeps its size and spell
+- The skeleton in the Holy Mosque no longer despawns
 
 ## [1.3.1+1.21.1]
 

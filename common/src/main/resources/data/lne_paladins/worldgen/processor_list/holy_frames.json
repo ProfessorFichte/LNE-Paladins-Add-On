@@ -1,0 +1,13 @@
+{
+  "processors": [
+    {
+      "processor_type": "mrpg_lib:item_frame_items",
+      "items": [
+        "minecraft:honeycomb",
+        "minecraft:candle",
+        "runes:healing_stone",
+        "runes:healing_stone"
+      ]
+    }
+  ]
+}

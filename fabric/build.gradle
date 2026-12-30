@@ -36,6 +36,9 @@ configurations {
 }
 
 repositories {
+    mavenLocal {
+        content { includeModule('maven.modrinth', 'more-rpg-library') }
+    }
     maven { url 'https://maven.fabricmc.net' }
     maven { url 'https://maven.kosmx.dev/' }
     maven { url 'https://maven.shedaniel.me/' }
